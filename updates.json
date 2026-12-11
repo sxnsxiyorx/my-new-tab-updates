@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "my-new-tab@sxnsxi.local": {
+      "updates": [
+        {
+          "version": "1.6.0",
+          "update_link": "https://github.com/sxnsxiyorx/my-new-tab-updates/releases/download/v1.6.0/my-new-tab-1.6.0.xpi"
+        }
+      ]
+    }
+  }
+}
